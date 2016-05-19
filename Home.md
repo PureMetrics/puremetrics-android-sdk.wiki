@@ -3,12 +3,6 @@ Follow the steps below to integrate the SDK
 ##Integration
 Add the following in the `build.gradle` of your **app module**
 ```groovy
-repositories{
- maven {
-  dependencies{
-     url 'https://dl.bintray.com/puremetrics/maven/'
- }
-}
 compile 'io.puremetrics:core:1.0.0'
 ```
 Add the following line in your **Application** class
