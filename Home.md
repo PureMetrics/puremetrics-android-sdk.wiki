@@ -3,7 +3,7 @@ Follow the steps below to integrate the SDK
 ##Integration
 Add the following in the `build.gradle` of your **app module**
 ```groovy
-compile 'io.puremetrics:core:1.0.1+'
+compile 'io.puremetrics:core:1.0.2+'
 ```
 Add the following line in your **Application** class
 ```java
@@ -38,3 +38,10 @@ PureMetrics.withBuilder()
     ...
     .init(getApplicationContext());
 ```
+
+PureMetrics SDK adds the following permissions 
+
+1. `android.permission.INTERNET`
+2. `android.permission.ACCESS_NETWORK_STATE`
+
+PureMetrics SDK also includes Facebook Device YearClass [library](https://github.com/facebook/device-year-class)
