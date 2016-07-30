@@ -12,6 +12,9 @@ PureMetrics.withBuilder()
     .init(getApplicationContext());
 ```
 
+### Have a revenue source ? Subscription or one-time purchase ?
+Track Revenue as well. [Read this](https://github.com/PureMetrics/puremetrics-android-sdk/wiki/Tracking-Revenue)
+
 ## Optional Configurations
 In case you want to configure the session duration (Default session duration is 30mins)
 ```java
