@@ -16,8 +16,19 @@ Code Snippet
 
 ```java
 HashMap<String, Object> attrs = new HashMap<>();
-attrs.put("productid", 123456);
+attrs.put("product", 123456);
 attrs.put("category", "music");
+attrs.put("city", "SF");
+attrs.put("region", "CA");
+attrs.put("country", "US");
 PureMetrics.trackRevenue(100f, "usd", "nb", 20, "FLAT20", 1, attrs);
 ```
 
+### List of Meta attributes that PureMetrics inherently understands
+1. product
+2. category
+3. country
+4. region
+5. city 
+
+We follow the [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) standard for country codes and equivalent region and city codes
