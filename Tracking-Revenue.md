@@ -53,7 +53,7 @@ When tracking revenue you need to make a note of the following things:
     iii. Product Id
     iv. Category of the product
     v. any other valuable information which can be used to measure.
-6. Passing a distinct transaction id helps us map transactions to users and also show the drop offs after a transaction was initiated.
+6. Passing a distinct transaction id helps us map the stages in each user transaction and also show the drop offs after a transaction was initiated.
 
 ### Code Snippet
 
@@ -80,4 +80,4 @@ You can also send any additional metadata in `attrs` which might be useful for y
 
 PureMetrics understands the attributes product/category/etc. PureMetrics also tracks city/country/region based on the IP address of the user for every event/activity, but we still recommend you pass your own data for the same.
 
-We follow the [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) standard for country codes and equivalent region and city codes
+We follow the [ISO 3166-2](https://en.wikipedia.org/
