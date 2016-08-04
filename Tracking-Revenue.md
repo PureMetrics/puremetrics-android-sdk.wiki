@@ -58,7 +58,7 @@ When tracking revenue you need to make a note of the following things:
 ### Code Snippet
 
 ```java
- PureMetrics.trackTransactionStarted(""tok_18ei5a4KHIHhj0PD1o3kLu6G", attrs);
+ PureMetrics.trackTransactionStarted("tok_18ei5a4KHIHhj0PD1o3kLu6G", attrs);
 ```
 
 ```java
