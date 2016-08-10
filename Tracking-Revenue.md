@@ -108,8 +108,9 @@ final PureMetrics.Revenue.Builder revBuilder = new PureMetrics.Revenue.Builder()
 
 PureMetrics.transactionSuccessful(revBuilder.build());
 ```
-
 **Discount** in case of a successful transaction will be any coupons or offers the user might have applied for the transaction. Always pass both the coupon value and the coupon code.
+
+For detailed javadoc please [check this](https://puremetrics.github.io/puremetrics-android-sdk/reference/1.0.9/)
 
 When tracking revenue you need to make a note of the following things:
 
