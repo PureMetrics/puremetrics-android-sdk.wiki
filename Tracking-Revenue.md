@@ -24,7 +24,7 @@ Arguments:
 
 ```java
 final PureMetrics.Order.Builder orderBuilder = new PureMetrics.Order.Builder()
-        .addProduct("SKUID1", "music", 200, 0, 1, "USD")
+        .addProduct("SKUID1", "music", 200, 200, 1, "USD")
         .setTransactionId(transactionId)
         .addMeta(meta);
 PureMetrics.transactionStarted(orderBuilder.build());
@@ -35,7 +35,7 @@ When adding a product to the order builder you would need to specify the followi
 1. Product id
 2. Category 
 3. Unit price
-4. Discounted price
+4. Discounted price - if there is no discount, it's same as unit price
 5. Units to be sold for the current order
 6. Currency for product unit price
 
