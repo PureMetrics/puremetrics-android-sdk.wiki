@@ -18,7 +18,7 @@ Arguments:
 
 | Argument      | Type    | Description                                |
 |---------------|---------|--------------------------------------------|
-| order			|  Order  | Populated Order object for the transaction |
+| order	        |  Order  | Populated Order object for the transaction |
 
 * Java code snippet for building an Order and tracking it
 
@@ -29,12 +29,30 @@ final PureMetrics.Order.Builder orderBuilder = new PureMetrics.Order.Builder()
         .addMeta(meta);
 PureMetrics.transactionStarted(orderBuilder.build());
 ```
+**Note:**
+When adding a product to the order builder you would need to specify the following
+
+1. Product id
+2. Category 
+3. Unit price
+4. Discounted price
+5. Units to be sold for the current order
+6. Currency for product unit price
+
+The unit price specified here should be in the lowest possible unit of the currency.
+
+For example,
+
+A USD 1 unit price should be passed as 100 (cents)
+
+**Discounted price**: Is the price at which it is being sold in the current order after applying a discount or if there is a differential pricing for the product
+
 To generate the unique transaction id you can use the following code snippet
 ```java
 String transactionId = UUID.randomUUID().toString();
 ```
 
-The meta data is optiona, it should ideally be any revenue related meta data which you want to track to derive valuable insights.
+Meta data is optional, it should ideally be any revenue related meta data which you want to track to derive valuable insights.
 
 If for a single order a purchase starts, fails and then succeeds, it should ideally use the same transaction id. Then that entire journey of started to success or failure can be tracked
 
@@ -49,7 +67,7 @@ Arguments:
 
 | Argument          | Type                | Description                              |
 |-------------------|---------------------|------------------------------------------|
-| failedTransaction	|  FailedTransaction  | Populated Failed Transaction object      |
+| failedTransaction |  FailedTransaction  | Populated Failed Transaction object      |
 
 * Java code snippet for building an Failed transaction and tracking it
 
@@ -64,6 +82,8 @@ final PureMetrics.FailedTransaction.Builder ftBuilder = new PureMetrics.FailedTr
 
 PureMetrics.transactionFailed(ftBuilder.build());
 ```
+
+**Payment Provider Transaction ID** is the ID using which the transaction can be traced in the payment gateways system. For example, incase of Stripe, this is your **Balance Transaction** id which is passed in the response.
 
 ### Tracking Transaction Success
 
@@ -88,6 +108,8 @@ final PureMetrics.Revenue.Builder revBuilder = new PureMetrics.Revenue.Builder()
 
 PureMetrics.transactionSuccessful(revBuilder.build());
 ```
+
+**Discount** in case of a successful transaction will be any coupons or offers the user might have applied for the transaction. Always pass both the coupon value and the coupon code.
 
 When tracking revenue you need to make a note of the following things:
 
