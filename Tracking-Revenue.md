@@ -1,3 +1,5 @@
+## Deprecated
+
 Tracking revenue has been broken down into 3 different stages:
 
 1. Transaction Started
