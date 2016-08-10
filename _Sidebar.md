@@ -1,4 +1,4 @@
-* [Home](../wiki/)
+* [Integration](../wiki/)
 * [Dependencies & Permissions](../wiki/SDK-Dependencies-&-Permissions/)
 * [Tagging Existing Users](../wiki/Existing-vs-New-Users/)
 * [Track App Open Metadata](../wiki/Track-Metadata-for-App-Open/)
