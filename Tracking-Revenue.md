@@ -23,8 +23,13 @@ Arguments:
 * Java code snippet for building an Order and tracking it
 
 ```java
+
+HashMap<String, Object> productDim = new HashMap<>();
+productDim.put("genre", "hip-hop");
+productDim.put("category", "music");
+
 final PureMetrics.Order.Builder orderBuilder = new PureMetrics.Order.Builder()
-        .addProduct("SKUID1", "music", 200, 200, 1, "USD")
+        .addProduct("SKUID1", productDim, 200, 200, 1, "USD")
         .setTransactionId(transactionId)
         .addMeta(meta);
 PureMetrics.transactionStarted(orderBuilder.build());
@@ -33,7 +38,7 @@ PureMetrics.transactionStarted(orderBuilder.build());
 When adding a product to the order builder you would need to specify the following
 
 1. Product id
-2. Category 
+2. Product Dimensions
 3. Unit price
 4. Discounted price - if there is no discount, it's same as unit price
 5. Units to be sold for the current order
@@ -52,7 +57,7 @@ To generate the unique transaction id you can use the following code snippet
 String transactionId = UUID.randomUUID().toString();
 ```
 
-Meta data is optional, it should ideally be any revenue related meta data which you want to track to derive valuable insights.
+Metadata is optional, it should ideally be any revenue related metadata which you want to track to derive valuable insights.
 
 If for a single order a purchase starts, fails and then succeeds, it should ideally use the same transaction id. Then that entire journey of started to success or failure can be tracked
 
@@ -69,7 +74,7 @@ Arguments:
 |-------------------|---------------------|------------------------------------------|
 | failedTransaction |  FailedTransaction  | Populated Failed Transaction object      |
 
-* Java code snippet for building an Failed transaction and tracking it
+* Java code snippet for building a Failed transaction and tracking it
 
 ```java
 final PureMetrics.FailedTransaction.Builder ftBuilder = new PureMetrics.FailedTransaction.Builder()
