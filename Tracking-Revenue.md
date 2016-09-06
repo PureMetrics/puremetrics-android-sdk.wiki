@@ -133,6 +133,59 @@ When tracking revenue you need to make a note of the following things:
 
 It is advised to **not** have more than 20 metadata attributes.
 
+To convert price values into the acceptable format you can refer to the below code snippet
+```java
+
+public final class RevenueUtils {
+
+	private RevenueUtils() {
+		// Intentionally made private
+	}
+	
+	/**
+	 * Convert a string revenue data into long. Tolerance includes spaces on either ends
+	 * @param price Price value in string without the currency prefix. Example: 100.50
+	 * @return Get the price in long in the lowest possible denomination
+	 */
+	public static long getPrice(String price){
+		if(null == price || price.length() == 0)return 0;
+		price = price.trim();
+		if(price.length() == 0)return 0;
+		try{
+			double val = Double.parseDouble(price);
+			val *= 100;//converting into the lowest decimal value
+			return (int)val;
+		}catch(Throwable e){
+			
+		}
+		return 0;
+	}
+	
+	/**
+	 * Convert a string revenue data into long. Tolerance includes spaces on either ends and a revenue prefix
+	 * @param price Price value in string with or without the currency prefix/suffix. Example: INR 100.50
+	 * @param currencyPrefix The currency prefix or suffix in the present string
+	 * @return Get the price in long in the lowest possible denomination
+	 */
+	public static long getPrice(String price, String currencyPrefix){
+		if(null == price || price.length() == 0)return 0;
+		price = price.trim();
+		if(price.length() == 0)return 0;
+		try{
+			price = price.replace(currencyPrefix, "");
+			price = price.trim();
+			double val = Double.parseDouble(price);
+			val *= 100;//converting into the lowest decimal value
+			return (int)val;
+		}catch(Throwable e){
+			
+		}
+		return 0;
+	}
+	
+}
+```
+
 PureMetrics also tracks city/country/region based on the IP address of the user for every event/activity, but we still recommend you pass your own data for the same.
 
 We follow the [ISO 3166-2](https://en.wikipedia.org/ or country , region and city identification
