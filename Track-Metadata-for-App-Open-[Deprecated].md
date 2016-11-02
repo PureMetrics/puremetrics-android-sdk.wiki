@@ -1,3 +1,17 @@
+> This has been deprecated from SDK version 1.2.1
+
+In case you were using this method use the following methods appropriately.
+
+To track session start and add meta data use the following method
+```java
+PureMetrics.trackSessionStart(TYPE, extras);
+```
+
+All external touchpoints or attribution have been moved to the following method. This should be called for both install attribution and any external campaigns run line push,email,ads
+```java
+PureMetrics.trackDeeplinkAttribution(source, medium, campaign, deeplink, extras)
+```
+
 Add metadata to the session stating details of the app launch like, whether it was launched from a deep link present in a campaign, notification etc.
    
 ```java   
