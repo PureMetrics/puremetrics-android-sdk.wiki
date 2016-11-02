@@ -12,6 +12,8 @@ All external touchpoints or attribution have been moved to the following method.
 PureMetrics.trackDeeplinkAttribution(source, medium, campaign, deeplink, extras)
 ```
 
+***
+
 Add metadata to the session stating details of the app launch like, whether it was launched from a deep link present in a campaign, notification etc.
    
 ```java   
