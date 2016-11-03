@@ -10,5 +10,5 @@
 10. [Track Deeplink Attribution](../wiki/Track-Deeplink-Interaction)
 11. [Reset for User logout](../wiki/Reset-User-Information)
 12. [Reserved Keywords](../wiki/List-of-Reserved-Keywords)
-13. [Release Notes](../wiki/Release-Notes)
+13. [Release Notes](../releases)
 
