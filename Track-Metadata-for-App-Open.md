@@ -1,5 +1,3 @@
-> This has been deprecated from SDK version 1.2.1
-
 In case you were using this method use the following methods appropriately.
 
 To track session start and add meta data use the following method
@@ -13,6 +11,7 @@ PureMetrics.trackDeeplinkAttribution(source, medium, campaign, deeplink, extras)
 ```
 
 ***
+> This has been deprecated from SDK version 1.2.1
 
 Add metadata to the session stating details of the app launch like, whether it was launched from a deep link present in a campaign, notification etc.
    
