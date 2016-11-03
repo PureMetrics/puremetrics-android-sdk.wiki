@@ -32,7 +32,7 @@ PureMetrics.withBuilder()
 ```
 In case you have disabled auto tracking, you have to explicitly call session start. Additionally you can also pass some extra in the argument in the form of a `HashMap`.
 ```java
-PureMetrics.trackSessionStart();
+PureMetrics.trackSessionStart(null, null);
 ```
 In case you want to enable debug logs
 ```java
