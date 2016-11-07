@@ -3,7 +3,7 @@ Follow the steps below to integrate the SDK
 ##Integration
 Add the following in the `build.gradle` of your **app module**
 ```groovy
-compile 'io.puremetrics:core:1.1.0+'
+compile 'io.puremetrics:core:1.2.1+'
 ```
 Add the following line in your **Application** class
 ```java
