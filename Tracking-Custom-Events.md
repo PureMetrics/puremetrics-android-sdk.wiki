@@ -13,6 +13,6 @@ PureMetrics.trackEvent("ProductViewed", productDim);
 PureMetrics.trackEvent("play", null);
 ```
 ### Note:
-* Event Names & Attributes are not case sensitive.
-* Events Names & attributes with space will be replaced by underscore during processing
+* Event Names are case insensitive. Event names can only be Alphanumeric.
+* Event Names with space & dots will be replaced by underscore during processing. Special characters are trimmed from event names.
 
