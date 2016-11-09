@@ -5,7 +5,7 @@
 All Metrics. One Dashboard.
 </p>
 <p>
-<a href="http://www.puremetrics.io/?utm_source=github&utm_medium=wiki&utm_campaign=dev#signup">Signup</a>
+<a href="http://www.puremetrics.io/?utm_source=github&utm_medium=wiki&utm_campaign=dev">Signup</a>
 |
 <a href="../wiki/Integration">Integration</a>
 |
