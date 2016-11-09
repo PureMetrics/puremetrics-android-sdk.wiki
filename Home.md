@@ -24,7 +24,7 @@ All Metrics. One Dashboard.
 [Facebook Device Year Class](https://github.com/facebook/device-year-class) for getting the device year class
 
 ### Integration Effort
-Basic Integration takes 2 minutes to integrate
+Basic Integration takes 2 minutes
 
 ### Contact Us
 You can reach out to us at [hello@puremetrics.io](mailto:hello@puremetrics.io) or use the dashboard chat to get in touch with us
