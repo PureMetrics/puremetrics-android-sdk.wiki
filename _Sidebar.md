@@ -1,4 +1,4 @@
-1. [Integration](../wiki/)
+1. [Integration](../wiki/Integration)
 2. [Dependencies & Permissions](../wiki/SDK-Dependencies-&-Permissions/)
 3. [Migrating Existing Users](../wiki/Existing-vs-New-Users/)
 4. [Track App Open Metadata](../wiki/Track-Metadata-for-App-Open/)
