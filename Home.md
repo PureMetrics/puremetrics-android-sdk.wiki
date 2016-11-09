@@ -18,7 +18,7 @@ All Metrics. One Dashboard.
 
 ### Supports
 * Android SDK Version: 14+ (From Ice Cream Sandwich to the latest)
-* Offline Mode: &#9989; Events are sync again when data connection is available
+* Offline Mode: &#9989; Events are synced again when data connection is available
 
 ### Dependency
 [Facebook Device Year Class](https://github.com/facebook/device-year-class) for getting the device year class
