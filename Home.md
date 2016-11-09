@@ -7,7 +7,7 @@ All Metrics. One Dashboard.
 <p>
 <a href="http://www.puremetrics.io/?utm_source=github&utm_medium=wiki&utm_campaign=dev#signup">Signup</a>
 |
-<a href="/Integration">Integration</a>
+<a href="../wiki/Integration">Integration</a>
 |
 <a target="_blank" href="https://puremetrics.github.io/puremetrics-android-sdk/reference/1.2.1/">API Reference</a>
 | 
