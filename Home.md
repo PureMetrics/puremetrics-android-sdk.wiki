@@ -17,7 +17,7 @@ All Metrics. One Dashboard.
 <a href="http://www.methodscount.com/?lib=io.puremetrics%3Acore%3A1.2.1"><img src="https://img.shields.io/badge/Methods and size-core: 343 | deps: 47 | 51 KB-e91e63.svg"/></a>
 
 ### Supports
-* Android SDK Version: 14+ (Ice Cream Sandwich)
+* Android SDK Version: 14+ (From Ice Cream Sandwich to the latest)
 * Offline Mode: &#9989; Events are sync again when data connection is available
 
 ### Dependency
