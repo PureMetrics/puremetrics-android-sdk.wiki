@@ -12,5 +12,14 @@ The following keywords cannot be used in event names and attributes. These are r
 * _onb
 * _refl
 * _refr
+* products
+* payments
+* sessions
+* transactions
+* acquisitions
+* cancellations
+* device_attributes
+* user_attributes
+* user_mapping
 
 _We will keep updating this list when we add new features and events_
